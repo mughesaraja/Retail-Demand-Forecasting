@@ -34,6 +34,19 @@ By accurately predicting future sales, businesses can optimize their supply chai
  - Performance: Achieved an average MAPE of 4.39%, demonstrating an accuracy rate of over 95% in predicting daily demand across 10  locations.
  - Reliability: The model's high precision (under 5% eroor) allows for significant reductions in safety stock, potentially saving thousands in monthly holding costs.
 
+---
+
+## Addressing Data Sparsity & Zero-Demand Logic
+In the raw dataset, days with no sales for specific items were represented as missing entries. To maintain a continuous time-series for Facebook Prophet, I performed the following:
+
+**Zero-Filling (Imputation):** Systematically filled gaps with 0 sales to ensure the model recognized periods of low demand rather than treating them as missing observations.
+
+**Business Logic Impact:** This prevented the model from 'hallucinating' demand during slow periods, resulting in a more conservative and accurate MAPE (Mean Absolute Percentage Error).
+
+**Scale Management:** Handled this across **913,000 rows**, ensuring the data remained performant for the forecasting engine.
+
+---
+
 **Visualisations**
 90-Day Forecast
 <img width="989" height="612" alt="90_day_sales_forecast" src="https://github.com/user-attachments/assets/75b750b1-9d07-4b16-86d0-baa7969a1ac7" />
