@@ -6,14 +6,18 @@ In a multi-store retail environment, inventory is a liability if it sits on shel
 
 By accurately predicting future sales, businesses can optimize their supply chain, reduce warehouse holding costs, and ensure high-demand items are always in stock.
 
-**Key Business Insights**
+---
+
+## Key Business Insights
  - The Summer Peak: Analysis revealed a 35% increase in total volume every July. This suggests a seasonal procurement cycle that must begin in Q2 to avoid stockouts.
 
  - Weekend Operations: Sunday represents the highest sales volume of the week (the "Sawtooth" pattern). I recommended a 20% increase in weekend staffing levels to handle the surge.
 
  - Store Disparity: Store 10 consistently out-performed Store 1 by nearly 2x, despite following identical seasonal trends, indicating a higher localized market density.
 
-**Technical Workflow**
+---
+
+## Technical Workflow
 1. Data Engineering & EDA
  - Aggregated 913,000 rows into a clean daily time-series format using Pandas.
 
@@ -47,7 +51,7 @@ In the raw dataset, days with no sales for specific items were represented as mi
 
 ---
 
-**Visualisations**
+## Visualisations
 90-Day Forecast
 <img width="989" height="612" alt="90_day_sales_forecast" src="https://github.com/user-attachments/assets/75b750b1-9d07-4b16-86d0-baa7969a1ac7" />
 
